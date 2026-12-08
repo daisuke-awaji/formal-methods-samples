@@ -1,0 +1,14 @@
+{
+  "sample": "d-z3-decision-table",
+  "tool": "Z3 4.15.4 (z3-solver, Python)",
+  "verify_seconds": 0.196,
+  "verify_size": "46 Z3 queries for R1-R6 on table_v1 (incl. parametric R5 over symbolic constants); 7 rules; 312 boundary/witness cases generated",
+  "mutants_total": 5,
+  "mutants_detected": 5,
+  "conformance_tests": 338,
+  "conformance_passed": 338,
+  "loc_spec": 58,
+  "loc_formal": 630,
+  "loc_impl": 50,
+  "loc_test": 113
+}

@@ -1,0 +1,22 @@
+M1_no_same_account_check: DETECTED (finished with 22 verified, 1 error)
+    formal/buggy/M1_no_same_account_check.dfy(231,8): Error: a postcondition could not be proved on this return path
+    231 |         return InvalidAmount;
+    formal/buggy/M1_no_same_account_check.dfy(210,63): Related location: this is the postcondition that could not be proved
+    210 |       ensures ValidId(from) && ValidId(to) && from == to ==> r == SameAccount
+M2_bsearch_hi_mid_minus_1: DETECTED (finished with 22 verified, 2 errors)
+    formal/buggy/M2_bsearch_hi_mid_minus_1.dfy(264,26): Error: this invariant could not be proved to be maintained by the loop
+    264 |         invariant 0 <= lo <= hi <= |hist|
+    formal/buggy/M2_bsearch_hi_mid_minus_1.dfy(266,18): Error: this invariant could not be proved to be maintained by the loop
+    266 |         invariant forall k :: hi <= k < |hist| ==> hist[k].seqNo >= s
+M3_withdraw_strict_gt: DETECTED (finished with 22 verified, 1 error)
+    formal/buggy/M3_withdraw_strict_gt.dfy(190,8): Error: a postcondition could not be proved on this return path
+    190 |         return InsufficientFunds;
+    formal/buggy/M3_withdraw_strict_gt.dfy(172,81): Related location: this is the postcondition that could not be proved
+    172 |       ensures ValidId(id) && ValidAmount(amount) && old(bal)[id] >= amount ==> r == Ok
+M4_failure_appends_history: DETECTED (finished with 22 verified, 1 error)
+    formal/buggy/M4_failure_appends_history.dfy(238,8): Error: a postcondition could not be proved on this return path
+    238 |         return InsufficientFunds;
+    formal/buggy/M4_failure_appends_history.dfy(207,19): Related location: this is the postcondition that could not be proved
+    207 |       ensures Valid()
+    formal/buggy/M4_failure_appends_history.dfy(82,10): Related location: this proposition could not be proved
+    82 |       && (forall i :: 0 <= i < n ==> bal[i] == Replay(hist, i))
