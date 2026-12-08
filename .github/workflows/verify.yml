@@ -1,0 +1,24 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      FMTOOLS: /tmp/fmtools
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/fmtools
+          key: fmtools-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('scripts/setup-tools.sh') }}
+      - run: ./scripts/setup-tools.sh
+      - run: ./scripts/verify-all.sh

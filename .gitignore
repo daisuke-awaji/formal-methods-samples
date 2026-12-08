@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.pyc
+states/
+*_TTrace_*
+*.dtr
+samples/*/evidence/tmp/
+.DS_Store
