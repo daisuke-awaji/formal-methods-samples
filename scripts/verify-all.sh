@@ -11,4 +11,5 @@ for d in "$ROOT"/samples/*/; do
   if (cd "$d" && ./run.sh); then status=PASS; else status=FAIL; fail=1; fi
   echo "$status $name ($(( $(date +%s) - start ))s)"
 done
+python3 "$ROOT/scripts/summarize.py" || fail=1
 exit $fail

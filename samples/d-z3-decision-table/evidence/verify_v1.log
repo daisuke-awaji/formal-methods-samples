@@ -1,0 +1,13 @@
+== checking formal/table_v1.json (契約方式の決定表 v1) with Z3 4.15.4
+[PASS] R1: every input in range matches at least one rule (unsat: no gap)
+[PASS] R2: no two rules overlap (21 pairs unsat)
+[PASS] R3: with urgent=sole_source=false the method never gets less strict as amount grows
+[PASS] R4: EmergencyDirect only when amount <= E, SmallDirect only when amount <= S(c)
+[PASS] R5: S(c) < Q(c) < E < D for every category
+[PASS] R5: parametric: R1 and R2 hold for EVERY choice of constants satisfying the premise
+[INFO] R5: R1/R2 depend on 'S(c) < Q(c)': with it broken, Z3 finds constants {D=2, E=1, Q_Construction=0, Q_Goods=0, Q_Service=0, S_Construction=1, S_Goods=0, S_Service=0}; input category=Construction amount=1 urgent=False sole_source=False -> rules ['T1', 'T5']
+[INFO] R5: R1/R2 depend on 'Q(c) < E': with it broken, Z3 finds constants {D=1, E=0, Q_Construction=3, Q_Goods=2, Q_Service=3, S_Construction=2, S_Goods=1, S_Service=2}; input category=Construction amount=2 urgent=False sole_source=False -> rules ['T1', 'T6']
+[INFO] R5: R1/R2 depend on 'E < D': with it broken, Z3 finds constants {D=0, E=2, Q_Construction=1, Q_Goods=1, Q_Service=1, S_Construction=0, S_Goods=0, S_Service=0}; input category=Construction amount=1 urgent=False sole_source=False -> rules ['T4', 'T6']
+[PASS] R6: every rule is reachable: T1@Goods/0, T2@Goods/500,001, T3@Goods/50,000,001, T4@Goods/500,001, T5@Construction/50,000,001, T6@Construction/100,000,001, T7@Goods/50,000,001
+== ALL REQUIREMENTS HOLD (46 Z3 queries, 0.05s)
+== wrote 312 cases to /tmp/ws/development/formal-methods-samples/samples/d-z3-decision-table/evidence/tmp/generated_cases.json (84 extra Z3 queries for witnesses)

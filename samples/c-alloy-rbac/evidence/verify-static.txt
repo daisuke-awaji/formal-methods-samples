@@ -1,0 +1,8 @@
+00. check R1_CustomerOnlyOwn       0       UNSAT
+01. check R2_ClosedOnlyViewReopenDelete     0       UNSAT
+02. check R3_AgentOnlyOwnTeam      0       UNSAT
+03. check R4_DeleteReopenAdminOnly     0       UNSAT
+04. check R5_AssignTargetInTeam     0       UNSAT
+05. check R6_SomeoneCanClose       0       UNSAT
+06. check R7_EditorIsOwnerAssigneeOrAdmin     0       UNSAT
+07. run   Sanity                   0    1/1     SAT

@@ -1,0 +1,14 @@
+== checking formal/buggy/m2_t3_drop_not_u.json (m2_t3_drop_not_u) with Z3 4.15.4
+[PASS] R1: every input in range matches at least one rule (unsat: no gap)
+[FAIL] R2: overlap: T2 and T3 both match
+       counterexample: category=Goods amount=500,001 urgent=True sole_source=True -> rules ['T2', 'T3']
+[PASS] R3: with urgent=sole_source=false the method never gets less strict as amount grows
+[PASS] R4: EmergencyDirect only when amount <= E, SmallDirect only when amount <= S(c)
+[PASS] R5: S(c) < Q(c) < E < D for every category
+[FAIL] R5: parametric: R1/R2 fail even under the premise (structural bug in the rules)
+       counterexample: constants {D=4, E=3, Q_Construction=2, Q_Goods=1, Q_Service=2, S_Construction=0, S_Goods=0, S_Service=0}; input category=Goods amount=2 urgent=True sole_source=True -> rules ['T2', 'T3']
+[INFO] R5: R1/R2 depend on 'S(c) < Q(c)': with it broken, Z3 finds constants {D=2, E=1, Q_Construction=0, Q_Goods=0, Q_Service=0, S_Construction=2, S_Goods=0, S_Service=2}; input category=Service amount=2 urgent=False sole_source=False -> rules ['T1', 'T7']
+[INFO] R5: R1/R2 depend on 'Q(c) < E': with it broken, Z3 finds constants {D=1, E=0, Q_Construction=3, Q_Goods=1, Q_Service=1, S_Construction=2, S_Goods=0, S_Service=0}; input category=Construction amount=2 urgent=False sole_source=False -> rules ['T1', 'T6']
+[INFO] R5: R1/R2 depend on 'E < D': with it broken, Z3 finds constants {D=0, E=3, Q_Construction=2, Q_Goods=1, Q_Service=1, S_Construction=1, S_Goods=0, S_Service=0}; input category=Construction amount=1 urgent=False sole_source=False -> rules ['T1', 'T6']
+[PASS] R6: every rule is reachable: T1@Goods/0, T2@Goods/500,001, T3@Goods/500,001, T4@Goods/500,001, T5@Construction/50,000,001, T6@Construction/100,000,001, T7@Goods/50,000,001
+== VIOLATED: R2, R5 (46 Z3 queries, 0.06s)

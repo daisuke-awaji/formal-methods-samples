@@ -101,3 +101,12 @@ run Lifecycle {
           and eventually (Ev.act = Delete and Ev.tk = t))))
   }
 } for 4 User, 2 Team, 3 Ticket, 1..8 steps
+
+-- apply の照合用：正しい規則で起こりうるトレースを複数出し（run.sh は -r で件数を指定）、
+-- 実装の apply で再生して各ステップの次状態が一致することを確かめる。
+run SampleTraces {
+  some t: Ticket | t in Live
+  eventually Ev.act = Assign
+  eventually Ev.act = Close
+  eventually some (Ev.act & (Reopen + Delete))
+} for 4 User, 2 Team, 2 Ticket, 1..5 steps

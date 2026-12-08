@@ -1,0 +1,27 @@
+== 1. verify formal/ (correct spec)
+  static  R1_CustomerOnlyOwn: UNSAT
+  static  R2_ClosedOnlyViewReopenDelete: UNSAT
+  static  R3_AgentOnlyOwnTeam: UNSAT
+  static  R4_DeleteReopenAdminOnly: UNSAT
+  static  R5_AssignTargetInTeam: UNSAT
+  static  R6_SomeoneCanClose: UNSAT
+  static  R7_EditorIsOwnerAssigneeOrAdmin: UNSAT
+  dynamic R8_D1Preserved: UNSAT
+  dynamic R9_OnlyAdminReopens: UNSAT
+  dynamic R2_Reachable: UNSAT
+  dynamic R3_Reachable: UNSAT
+  dynamic R5_Reachable: UNSAT
+  runs Sanity/Lifecycle/SampleTraces: SAT (non-vacuous)
+== 2. mutants (formal/buggy/*.als replaces rules.als)
+  M1_agent_edit_closed: R2_ClosedOnlyViewReopenDelete -> counterexample (SAT)
+  M2_assign_no_team_check: R5_AssignTargetInTeam -> counterexample (SAT)
+  M2_assign_no_team_check: R8_D1Preserved -> counterexample (SAT)
+  M3_view_assignee_cross_team: R3_Reachable -> counterexample (SAT)
+  M4_customer_no_close: R6_SomeoneCanClose -> counterexample (SAT)
+  M5_assignee_reopen: R4_DeleteReopenAdminOnly -> counterexample (SAT)
+  M5_assignee_reopen: R9_OnlyAdminReopens -> counterexample (SAT)
+== 3. conformance tests
+# tests 20
+# pass 20
+# fail 0
+ALL OK

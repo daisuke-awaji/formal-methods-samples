@@ -11,4 +11,8 @@ fact OracleDef {
   Oracle.allowAssign = { u: User, t: Ticket, tg: User | ok[u, Assign, t, tg] }
 }
 
-run Enumerate {} for 4 User, 2 Team, 1 Ticket
+-- run.sh は既定で Enumerate（Ticket 3 以下）を -r 0 -t text で全件出す。
+-- 小さい範囲の確認用に Enumerate2（Ticket 2 以下）と Enumerate1（Ticket ちょうど 1）も置く。
+run Enumerate {} for 4 User, 2 Team, 3 Ticket
+run Enumerate2 {} for 4 User, 2 Team, 2 Ticket
+run Enumerate1 {} for 4 User, 2 Team, exactly 1 Ticket

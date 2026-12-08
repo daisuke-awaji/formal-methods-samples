@@ -1,80 +1,108 @@
-"""Builds workflow/samples.json (run_workflow definition) from common.md and per-step instructions."""
+"""Builds workflow/samples.json (run_workflow definition, retry run) from common.md."""
 import json
 import pathlib
 
 HERE = pathlib.Path(__file__).parent
 COMMON = (HERE / "common.md").read_text(encoding="utf-8")
 DEV = "019d8fdb-5706-7469-8d06-d1f0aa17bf92"  # Software Developer
-WORKER_MODEL = "global.anthropic.claude-opus-5-5"
-REVIEW_MODEL = "global.anthropic.claude-opus-5-5"
+MODEL = "global.anthropic.claude-opus-5-5"
 
-SAMPLE_REVIEW = """次の全てを、自分でコマンドを実行して確かめる（成果物は編集しない）。1 つでも満たさなければ、根拠（コマンドと出力）つきで差し戻す。
-1. `source /tmp/fmtools/env.sh`（無ければ先に ROOT/scripts/setup-tools.sh）の後、担当の run.sh が exit 0
-2. run.sh が、正しい形式仕様の検証成功・全変異で反例が出ること・照合テストの成功を、それぞれ実際に確かめている（変異の結果を無視して成功にしていない）
+NO_GIT = "git のコマンドは一切実行しない（git status・git diff も不可）。変更の確認は find・diff・sha256sum で行う。成果物は編集しない。`bash -c 'source /tmp/fmtools/env.sh; ...'` で実行する（無ければ先に `bash ROOT/scripts/setup-tools.sh`）。"
+
+FULL_CRITERIA = NO_GIT + """
+次の全てを、自分でコマンドを実行して確かめる。1 つでも満たさなければ、根拠（コマンドと出力）つきで差し戻す。
+1. 担当の `bash run.sh` が exit 0
+2. run.sh が、正しい形式仕様の検証成功・全変異で反例が出ること・照合テストの成功を、それぞれ実際に確かめている（変異の結果を無視して成功にしていない。試しに変異 1 つを正しい版に置き換えると run.sh が失敗することを、作業用コピー（/tmp 下）で確かめる）
 3. SPEC.md の全要件 R* が README のトレーサビリティ表にあり、形式仕様の該当箇所とテスト名が実在する
 4. SPEC.md の「わざと誤らせる版」の必須数を満たし、各変異が SPEC に書かれた要件の違反として検出されている
 5. SPEC.md の「照合の要件」を満たしている（件数・方法）。形式仕様を実装側に書き写しただけの循環した照合になっていない
-6. evidence/metrics.json が PLAN.md 3.3 の全項目を持つ
-7. SPEC.md が変更されておらず、担当ディレクトリ以外に書き込んでいない
-8. README に、形式検証が保証しない範囲（検証の範囲・継ぎ目）が書かれている"""
+6. evidence/metrics.json が PLAN.md 3.3 の全項目を持ち、値が run.sh の実行結果と一致する
+7. README に、形式検証が保証しない範囲（検証の範囲・継ぎ目）が書かれている"""
 
-SAMPLES = {
-    "sample_a": ("samples/a-tlaplus-inventory", "TLA+ / TLC", """
-- トレース検証は TLC で行うことを第一とする（実装のトレースを TLA+ の列に変換し、TLC で各遷移が Next を満たすか検査する）。代替手段にする場合は SPEC の条件に従い、理由を README に書く
-- TLC は `java -XX:+UseParallelGC -cp $TLA2TOOLS tlc2.TLC -workers auto` で実行できる。状態が増えすぎる場合は定数を小さくする"""),
-    "sample_b": ("samples/b-dafny-ledger", "Dafny", """
-- Dafny は `dafny verify` / `dafny translate js` / `dafny build --target:js` が使える（Z3 4.15.4 が PATH にあり、Dafny 4.11.0 で動作確認済み）
-- 生成された JavaScript は外部パッケージなしで node から実行できることを確認済み
-- assume・{:verify false}・{:axiom} を使っていないことを run.sh で grep して確かめる"""),
-    "sample_c": ("samples/c-alloy-rbac", "Alloy 6", """
-- Alloy は `java -jar $ALLOY_JAR exec -f -o <出力ディレクトリ> <file.als>` で実行できる。aarch64 ではネイティブ SAT ソルバーが使えないため SAT4J で動く（"findPlatform unknown" のログは無視してよい）。`java -jar $ALLOY_JAR exec --help` で繰り返し列挙などのオプションを確かめる
-- 全件列挙の件数が大きすぎる場合は範囲を小さくし、範囲と件数を README に書く"""),
-    "sample_d": ("samples/d-z3-decision-table", "Z3", """
-- Python から `import z3` で使える（PYTHONPATH は env.sh で設定済み）。pytest は `python3 -m pytest`
-- SPEC の決定表 v1 が R1〜R6 を満たすことは計画段階で確認済み。満たさない結果が出たら、検査プログラムの誤りを先に疑う"""),
-}
+A_FORMAL_CRITERIA = NO_GIT + """
+次を自分で確かめ、満たさなければ根拠つきで差し戻す。
+1. formal/ に正しい仕様と TLC 用の MC モジュール・cfg があり、TLC で R1〜R8 のうち SPEC が形式仕様で確かめると定めた性質が全て検査され、合格する
+2. formal/buggy/ に SPEC の必須数以上の変異があり、それぞれ TLC で SPEC の要件の違反として反例が出る
+3. `bash run.sh` が exit 0 で、正しい仕様の合格と全変異の反例を出力の文字列で判定している（java の終了コードに頼っていない）
+4. 状態数と検査時間が evidence/ に記録されている"""
 
 
-def sample_step(step_id, path, tool, extra):
-    return {
-        "id": step_id,
-        "agentId": DEV,
-        "modelId": WORKER_MODEL,
-        "prompt": f"{COMMON}\n# 担当\n\n担当ディレクトリは `ROOT/{path}/`（{tool}）。その SPEC.md の要件を、PLAN.md の共通の作り方に従って実装する。\n\n# このサンプル固有の注意\n{extra}\n",
-        "review": {"agentId": DEV, "modelId": REVIEW_MODEL, "criteria": SAMPLE_REVIEW, "maxIterations": 2},
-    }
+def step(step_id, prompt, criteria, depends=None):
+    s = {"id": step_id, "agentId": DEV, "modelId": MODEL, "prompt": prompt,
+         "review": {"agentId": DEV, "modelId": MODEL, "criteria": criteria, "maxIterations": 2}}
+    if depends:
+        s["dependsOn"] = depends
+    return s
 
 
-INTEGRATE = f"""{COMMON}
-# 担当
+A_FORMAL = COMMON + """
+# 担当（前半：形式仕様）
 
-4 つのサンプルの統合。このステップだけは、ルートの README.md・scripts/・.github/・evidence/ と、PLAN.md 末尾への「8. 結果」節の追記に書き込んでよい（samples/ 配下は変更しない。不具合を見つけたら、その上流ステップに差し戻す）。
+担当ディレクトリは `ROOT/samples/a-tlaplus-inventory/`（TLA+ / TLC）。前回の実行ではファイルが 1 つも作られなかった。今回は次の順に、1 つずつ書いて実行して確かめる。実装と照合は後半のステップが行うので、このステップでは書かない。
 
-1. `ROOT/scripts/verify-all.sh` を実行し、4 サンプル全てが PASS することを確かめる
-2. verify-all.sh を拡張し、各 `samples/*/evidence/metrics.json` から比較表（Markdown）を `ROOT/evidence/summary.md` に書き出す
-3. ルート README.md の「状態」を更新し、比較表と、各ツールの向き不向き（どんな問題に使うか、どこまで保証するか、導入と実行の手間）の考察を追加する。考察は各サンプルの README と evidence に基づいて書く
-4. `.github/workflows/verify.yml` が x86_64 の ubuntu-24.04 で動くか、setup-tools.sh の x86_64 分岐を読んで確かめる（このステップでは CI を実行できないので、確かめた内容を最終出力に書く）
-5. PLAN.md の末尾に「8. 結果」節を追記する（各サンプルの検証時間・変異の検出数・照合テスト数、計画との差分）
+1. `formal/Inventory.tla`（SPEC のモデル）と `formal/MCInventory.tla`・`formal/MCInventory.cfg`。列の定数は MC の .tla で定義し、cfg で `Qty <- MCQty` のように渡す（cfg に `<<...>>` は書けない）
+2. TLC で合格することを確かめる：`java -XX:+UseParallelGC -cp $TLA2TOOLS tlc2.TLC -workers auto -config MCInventory.cfg MCInventory.tla`。状態が増えすぎる場合は定数を小さくする
+3. `formal/buggy/` に変異を SPEC の必須数以上。少なくとも「版を確かめない書き戻し → R2」「sold からの解放 → R4」を入れる。それぞれ TLC で反例が出ることを確かめる
+4. `run.sh`（形式仕様の部分）：TLC の出力の文字列（`No error has been found` と `Error:`・`is violated`）で合否を判定する。java の終了コードは違反時も 0 になることがあるので頼らない。正しい仕様の合格と全変異の反例を必須とし、どれかが違えば exit 1。後半のステップが照合を追記できるよう、関数に分けておく
+5. `evidence/` に TLC のログ、状態数、検査時間を残す
+
+前回わかったこと：cfg の CONSTANTS に列を直接書くとエラーになる。`PrintT` と `-continue` は動く。
 """
 
-INTEGRATE_REVIEW = """自分でコマンドを実行して確かめる（成果物は編集しない）。満たさなければ根拠つきで差し戻す。
-1. ROOT/scripts/verify-all.sh が exit 0 で、4 サンプル全て PASS
-2. ROOT/evidence/summary.md の数値が各 metrics.json と一致する
-3. README の比較表と考察が、各サンプルの README・evidence の事実と矛盾しない
-4. samples/ 配下が統合ステップで変更されていない"""
+A_IMPL = COMMON + """
+# 担当（後半：実装と照合）
+
+担当ディレクトリは `ROOT/samples/a-tlaplus-inventory/`。前半のステップが formal/ と run.sh（形式仕様の部分）を作り、レビューに合格している。formal/ の仕様は変えない（不具合があれば前半のステップに差し戻す）。次の順に、1 つずつ書いて実行して確かめる。
+
+1. `impl/`：SPEC に従った Node.js の実装（InventoryStore、reserve・confirm・release）、種を指定できる決定的スケジューラ、JSON Lines のトレース出力。`impl/naive.js`（版を確かめない素朴な実装）も作る
+2. `test/`：実装のトレースを TLA+ の列に変換し、TLC で各遷移が Next を満たすかを検査する（トレースを定数にした検査用モジュールを生成し、Init でトレースの先頭、各ステップで「次の状態がトレースの次の要素と等しく、かつ Next を満たす」を確かめる）。件数は SPEC の数以上。naive.js のトレースが不合格になることも確かめる。TLC の起動回数が多すぎて遅い場合は、複数のトレースを 1 つのモジュールにまとめる
+3. run.sh に照合を組み込み、`evidence/metrics.json`（PLAN.md 3.3 の全項目）を出力する
+4. `README.md`：全 R* の、仕様の箇所とテスト名を対応させたトレーサビリティ表と、検証が保証しない範囲
+"""
+
+C_IMPL = COMMON + """
+# 担当
+
+担当ディレクトリは `ROOT/samples/c-alloy-rbac/`（Alloy 6）。前回の実行で次のものができている。まず中身を読み、続きから作る。
+
+- `formal/rules.als`・`world.als`・`static.als`・`dynamic.als`・`enum.als` と `formal/buggy/` の変異 5 本（M1〜M5）
+- 正しい仕様では、static（R1〜R7）と dynamic（R8、R9、到達状態の R2・R3・R5）で反例なし。M3 だけ反例を確認済み
+- 全件列挙（`-r 0 -t json`）の件数：4 User・2 Team で、Ticket ちょうど 1 なら 240 件、ちょうど 2 なら 1,770 件、3 以下なら 13,758 件（約 56 秒、141 MB）
+- `var` を含むモデルの `-t json` 出力には Ticket と Live の値が出ない。動的な反例は `-t text` の出力を解析する
+
+Alloy の実行は `java -jar $ALLOY_JAR exec -f -o <出力ディレクトリ> <file.als>`。出力ディレクトリは担当ディレクトリ内の `evidence/tmp/`（.gitignore 済み）か /tmp 下にする。
+
+次の順に、1 つずつ書いて実行して確かめる。
+
+1. M1、M2、M4、M5 を実行し、狙った assert で反例が出ることを確かめる（狙いどおりでなければ変異を直す）
+2. `impl/rbac.js`：SPEC から手書きする `can` と `apply`（.als を書き写さない）
+3. `test/`（node:test）：全件列挙の結果と実装の許可・拒否を、全組み合わせ（ユーザー×操作×チケット×Assign の相手）で照合する。範囲は 2 Ticket 以下を基本とし、時間に余裕があれば 3 Ticket 以下にする。範囲と件数は README に書く。変異の反例を回帰テストにする
+4. `run.sh`：正しい仕様の全 check で反例なし、各変異で狙った assert の反例（出力の文字列で判定）、照合テストの成功、を全て必須とし、どれかが違えば exit 1。`evidence/metrics.json`（PLAN.md 3.3 の全項目）を出力する
+5. `README.md`：全 R* の、assert 名と実在するテスト名を対応させたトレーサビリティ表、列挙の範囲と件数、形式検証が保証しない範囲（範囲の上限、対称性除去、.als と JS の継ぎ目、var モデルの JSON 出力の問題）
+"""
+
+
+def review_only(sample):
+    return f"""{COMMON}
+# 担当（レビューのみ）
+
+`ROOT/samples/{sample}/` は前回の実行で完成しているが、同期の衝突でレビューまで進まなかった。このステップでは**ファイルを編集せず**、次の基準を自分でコマンドを実行して確かめ、項目ごとに合否と根拠（コマンドと出力）を報告する。不合格の項目には、直し方の案を書く。run.sh が evidence/ を書き換えるのは構わない。
+
+{FULL_CRITERIA}
+"""
+
+
+REVIEW_ONLY_CRITERIA = "報告が基準 1〜7 の全項目について、合否と、実際に実行したコマンドと出力の根拠を含んでいること。ファイルの編集（run.sh による evidence/ の更新を除く）や git の実行をしていないこと。"
 
 workflow = {
-    "goal": "形式手法（TLA+ / Dafny / Alloy / Z3）で仕様から厳密に実装する 4 サンプルを、PLAN.md と各 SPEC.md に従って実装・検証し、統合する",
+    "goal": "形式手法サンプルの再実行：A（TLA+）を形式仕様と実装の 2 段階で作り、C（Alloy）を続きから完成させ、B（Dafny）と D（Z3）をレビューする",
     "maxConcurrency": 3,
-    "steps": [sample_step(k, *v) for k, v in SAMPLES.items()] + [
-        {
-            "id": "integrate",
-            "agentId": DEV,
-            "modelId": WORKER_MODEL,
-            "dependsOn": list(SAMPLES),
-            "prompt": INTEGRATE,
-            "review": {"agentId": DEV, "modelId": REVIEW_MODEL, "criteria": INTEGRATE_REVIEW, "maxIterations": 2},
-        }
+    "steps": [
+        step("a_formal", A_FORMAL, A_FORMAL_CRITERIA),
+        step("c_impl", C_IMPL, FULL_CRITERIA),
+        step("review_b", review_only("b-dafny-ledger"), REVIEW_ONLY_CRITERIA),
+        step("review_d", review_only("d-z3-decision-table"), REVIEW_ONLY_CRITERIA),
+        step("a_impl", A_IMPL, FULL_CRITERIA, ["a_formal"]),
     ],
 }
 

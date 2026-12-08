@@ -1,0 +1,18 @@
+== checking formal/buggy/m5_t7_drop_category.json (m5_t7_drop_category) with Z3 4.15.4
+[PASS] R1: every input in range matches at least one rule (unsat: no gap)
+[FAIL] R2: overlap: T5 and T7 both match
+       counterexample: category=Construction amount=50,000,001 urgent=False sole_source=False -> rules ['T5', 'T7']
+[FAIL] R2: overlap: T6 and T7 both match
+       counterexample: category=Construction amount=100,000,001 urgent=False sole_source=False -> rules ['T6', 'T7']
+[FAIL] R3: severity drops: T7(GeneralTender) at 20,000,001 but T5(DesignatedTender) at larger 20,000,002
+       counterexample: category=Construction amount=20,000,001 urgent=False sole_source=False -> rules ['T5', 'T7']
+       and:            category=Construction amount=20,000,002 urgent=False sole_source=False -> rules ['T5', 'T7']
+[PASS] R4: EmergencyDirect only when amount <= E, SmallDirect only when amount <= S(c)
+[PASS] R5: S(c) < Q(c) < E < D for every category
+[FAIL] R5: parametric: R1/R2 fail even under the premise (structural bug in the rules)
+       counterexample: constants {D=3, E=2, Q_Construction=1, Q_Goods=1, Q_Service=1, S_Construction=0, S_Goods=0, S_Service=0}; input category=Construction amount=4 urgent=False sole_source=False -> rules ['T6', 'T7']
+[INFO] R5: R1/R2 depend on 'S(c) < Q(c)': with it broken, Z3 finds constants {D=2, E=1, Q_Construction=0, Q_Goods=0, Q_Service=0, S_Construction=0, S_Goods=1, S_Service=0}; input category=Goods amount=1 urgent=False sole_source=False -> rules ['T1', 'T7']
+[INFO] R5: R1/R2 depend on 'Q(c) < E': with it broken, Z3 finds constants {D=2, E=0, Q_Construction=1, Q_Goods=1, Q_Service=1, S_Construction=0, S_Goods=0, S_Service=0}; input category=Construction amount=2 urgent=False sole_source=False -> rules ['T5', 'T7']
+[INFO] R5: R1/R2 depend on 'E < D': with it broken, Z3 finds constants {D=0, E=2, Q_Construction=1, Q_Goods=1, Q_Service=1, S_Construction=0, S_Goods=0, S_Service=0}; input category=Construction amount=2 urgent=True sole_source=False -> rules ['T2', 'T6']
+[PASS] R6: every rule is reachable: T1@Goods/0, T2@Goods/500,001, T3@Goods/50,000,001, T4@Goods/500,001, T5@Construction/50,000,001, T6@Construction/100,000,001, T7@Goods/50,000,001
+== VIOLATED: R2, R3, R5 (46 Z3 queries, 0.06s)

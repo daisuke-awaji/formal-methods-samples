@@ -1,0 +1,12 @@
+formal/buggy/M1_no_same_account_check.dfy(231,8): Error: a postcondition could not be proved on this return path
+    |
+231 |         return InvalidAmount;
+    |         ^^^^^^^^^^^^^^^^^^^^^
+
+formal/buggy/M1_no_same_account_check.dfy(210,63): Related location: this is the postcondition that could not be proved
+    |
+210 |       ensures ValidId(from) && ValidId(to) && from == to ==> r == SameAccount
+    |                                                                ^^
+
+
+Dafny program verifier finished with 22 verified, 1 error

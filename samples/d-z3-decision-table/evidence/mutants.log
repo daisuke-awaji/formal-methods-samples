@@ -1,0 +1,34 @@
+DETECTED m1_t4_strict_q: == VIOLATED: R1, R5 (46 Z3 queries, 0.06s)
+    [FAIL] R1: gap: an input matches no rule
+           counterexample: category=Service amount=10,000,000 urgent=False sole_source=False -> rules []
+    --
+    [FAIL] R5: parametric: R1/R2 fail even under the premise (structural bug in the rules)
+           counterexample: constants {D=4, E=3, Q_Construction=2, Q_Goods=1, Q_Service=2, S_Construction=1, S_Goods=0, S_Service=0}; input category=Construction amount=2 urgent=False sole_source=False -> rules []
+DETECTED m2_t3_drop_not_u: == VIOLATED: R2, R5 (46 Z3 queries, 0.06s)
+    [FAIL] R2: overlap: T2 and T3 both match
+           counterexample: category=Goods amount=500,001 urgent=True sole_source=True -> rules ['T2', 'T3']
+    --
+    [FAIL] R5: parametric: R1/R2 fail even under the premise (structural bug in the rules)
+           counterexample: constants {D=4, E=3, Q_Construction=2, Q_Goods=1, Q_Service=2, S_Construction=0, S_Goods=0, S_Service=0}; input category=Goods amount=2 urgent=True sole_source=True -> rules ['T2', 'T3']
+DETECTED m3_q_construction_over_e: == VIOLATED: R1, R5 (46 Z3 queries, 0.06s)
+    [FAIL] R1: gap: an input matches no rule
+           counterexample: category=Construction amount=60,000,000 urgent=True sole_source=False -> rules []
+    --
+    [FAIL] R5: constant premise S(c) < Q(c) < E < D broken: Construction: S=2,000,000 Q=60,000,000 E=50,000,000 D=100,000,000
+    [PASS] R5: parametric: R1 and R2 hold for EVERY choice of constants satisfying the premise
+DETECTED m4_t5_t6_gap_at_d: == VIOLATED: R1, R5 (46 Z3 queries, 0.06s)
+    [FAIL] R1: gap: an input matches no rule
+           counterexample: category=Construction amount=100,000,000 urgent=False sole_source=False -> rules []
+    --
+    [FAIL] R5: parametric: R1/R2 fail even under the premise (structural bug in the rules)
+           counterexample: constants {D=5, E=4, Q_Construction=2, Q_Goods=1, Q_Service=3, S_Construction=1, S_Goods=0, S_Service=0}; input category=Construction amount=5 urgent=False sole_source=False -> rules []
+DETECTED m5_t7_drop_category: == VIOLATED: R2, R3, R5 (46 Z3 queries, 0.06s)
+    [FAIL] R2: overlap: T5 and T7 both match
+           counterexample: category=Construction amount=50,000,001 urgent=False sole_source=False -> rules ['T5', 'T7']
+    [FAIL] R2: overlap: T6 and T7 both match
+           counterexample: category=Construction amount=100,000,001 urgent=False sole_source=False -> rules ['T6', 'T7']
+    [FAIL] R3: severity drops: T7(GeneralTender) at 20,000,001 but T5(DesignatedTender) at larger 20,000,002
+           counterexample: category=Construction amount=20,000,001 urgent=False sole_source=False -> rules ['T5', 'T7']
+    --
+    [FAIL] R5: parametric: R1/R2 fail even under the premise (structural bug in the rules)
+           counterexample: constants {D=3, E=2, Q_Construction=1, Q_Goods=1, Q_Service=1, S_Construction=0, S_Goods=0, S_Service=0}; input category=Construction amount=4 urgent=False sole_source=False -> rules ['T6', 'T7']

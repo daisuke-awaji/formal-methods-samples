@@ -1,0 +1,14 @@
+{
+  "sample": "c-alloy-rbac",
+  "tool": "Alloy 6.2.0.202501090817 (SAT4J)",
+  "verify_seconds": 19.04,
+  "verify_size": "12 checks (7 static R1-R7 + 5 temporal R8,R9,R2/R3/R5 reachable) for 4 User, 2 Team, 3 Ticket (temporal 1..8 steps), all UNSAT; enumeration Enumerate: 13758 instances in 49.97s -> 1527552 can() decisions compared; apply replay: 400 traces / 1527 events",
+  "mutants_total": 5,
+  "mutants_detected": 5,
+  "conformance_tests": 20,
+  "conformance_passed": 20,
+  "loc_spec": 56,
+  "loc_formal": 221,
+  "loc_impl": 90,
+  "loc_test": 361
+}

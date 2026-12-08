@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: conformance: can() matches Alloy Oracle on all 0-ticket instances
+ok 1 - conformance: can() matches Alloy Oracle on all 0-ticket instances
+  ---
+  duration_ms: 1.557638
+  type: 'test'
+  ...
+# Subtest: conformance: can() matches Alloy Oracle on all 1-ticket instances
+ok 2 - conformance: can() matches Alloy Oracle on all 1-ticket instances
+  ---
+  duration_ms: 5.903821
+  type: 'test'
+  ...
+# Subtest: conformance: can() matches Alloy Oracle on all 2-ticket instances
+ok 3 - conformance: can() matches Alloy Oracle on all 2-ticket instances
+  ---
+  duration_ms: 52.954854
+  type: 'test'
+  ...
+# Subtest: conformance: can() matches Alloy Oracle on all 3-ticket instances
+ok 4 - conformance: can() matches Alloy Oracle on all 3-ticket instances
+  ---
+  duration_ms: 393.558123
+  type: 'test'
+  ...
+# Subtest: conformance: oracle file is non-empty and every instance satisfies the data model
+ok 5 - conformance: oracle file is non-empty and every instance satisfies the data model
+  ---
+  duration_ms: 8.713539
+  type: 'test'
+  ...
+# Subtest: regression M1_agent_edit_closed__R2_ClosedOnlyViewReopenDelete: counterexample is rejected by the correct implementation
+ok 6 - regression M1_agent_edit_closed__R2_ClosedOnlyViewReopenDelete: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 4.061932
+  type: 'test'
+  ...
+# Subtest: regression M1_agent_edit_closed__R2_Reachable: counterexample is rejected by the correct implementation
+ok 7 - regression M1_agent_edit_closed__R2_Reachable: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.596803
+  type: 'test'
+  ...
+# Subtest: regression M2_assign_no_team_check__R5_AssignTargetInTeam: counterexample is rejected by the correct implementation
+ok 8 - regression M2_assign_no_team_check__R5_AssignTargetInTeam: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.47548
+  type: 'test'
+  ...
+# Subtest: regression M2_assign_no_team_check__R8_D1Preserved: counterexample is rejected by the correct implementation
+ok 9 - regression M2_assign_no_team_check__R8_D1Preserved: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.700964
+  type: 'test'
+  ...
+# Subtest: regression M2_assign_no_team_check__R5_Reachable: counterexample is rejected by the correct implementation
+ok 10 - regression M2_assign_no_team_check__R5_Reachable: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.523155
+  type: 'test'
+  ...
+# Subtest: regression M3_view_assignee_cross_team__R5_AssignTargetInTeam: counterexample is rejected by the correct implementation
+ok 11 - regression M3_view_assignee_cross_team__R5_AssignTargetInTeam: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.784829
+  type: 'test'
+  ...
+# Subtest: regression M3_view_assignee_cross_team__R8_D1Preserved: counterexample is rejected by the correct implementation
+ok 12 - regression M3_view_assignee_cross_team__R8_D1Preserved: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 1.099493
+  type: 'test'
+  ...
+# Subtest: regression M3_view_assignee_cross_team__R3_Reachable: counterexample is rejected by the correct implementation
+ok 13 - regression M3_view_assignee_cross_team__R3_Reachable: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.519697
+  type: 'test'
+  ...
+# Subtest: regression M3_view_assignee_cross_team__R5_Reachable: counterexample is rejected by the correct implementation
+ok 14 - regression M3_view_assignee_cross_team__R5_Reachable: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.827442
+  type: 'test'
+  ...
+# Subtest: regression M4_customer_no_close__R6_SomeoneCanClose: counterexample is rejected by the correct implementation
+ok 15 - regression M4_customer_no_close__R6_SomeoneCanClose: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.882617
+  type: 'test'
+  ...
+# Subtest: regression M5_assignee_reopen__R4_DeleteReopenAdminOnly: counterexample is rejected by the correct implementation
+ok 16 - regression M5_assignee_reopen__R4_DeleteReopenAdminOnly: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.422671
+  type: 'test'
+  ...
+# Subtest: regression M5_assignee_reopen__R9_OnlyAdminReopens: counterexample is rejected by the correct implementation
+ok 17 - regression M5_assignee_reopen__R9_OnlyAdminReopens: counterexample is rejected by the correct implementation
+  ---
+  duration_ms: 0.517867
+  type: 'test'
+  ...
+# Subtest: traces: fixture directory has traces
+ok 18 - traces: fixture directory has traces
+  ---
+  duration_ms: 0.896698
+  type: 'test'
+  ...
+# Subtest: traces: apply() reproduces every Alloy SampleTraces transition
+ok 19 - traces: apply() reproduces every Alloy SampleTraces transition
+  ---
+  duration_ms: 98.489586
+  type: 'test'
+  ...
+# Subtest: traces: apply() throws PermissionDenied and leaves world unchanged when not allowed
+ok 20 - traces: apply() throws PermissionDenied and leaves world unchanged when not allowed
+  ---
+  duration_ms: 0.646276
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 639.747495

@@ -1,0 +1,14 @@
+{
+  "traces": 400,
+  "steps": 1582,
+  "events": 1527,
+  "byAction": {
+    "Close": 448,
+    "Reopen": 386,
+    "Assign": 436,
+    "View": 110,
+    "Comment": 72,
+    "Edit": 61,
+    "Delete": 14
+  }
+}

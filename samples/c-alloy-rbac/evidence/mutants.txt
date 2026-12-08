@@ -1,0 +1,65 @@
+### M1_agent_edit_closed  (target: R2_ClosedOnlyViewReopenDelete)
+static: 00. check R1_CustomerOnlyOwn       0       UNSAT
+static: 01. check R2_ClosedOnlyViewReopenDelete     0    1/1     SAT
+static: 02. check R3_AgentOnlyOwnTeam      0       UNSAT
+static: 03. check R4_DeleteReopenAdminOnly     0       UNSAT
+static: 04. check R5_AssignTargetInTeam     0       UNSAT
+static: 05. check R6_SomeoneCanClose       0       UNSAT
+static: 06. check R7_EditorIsOwnerAssigneeOrAdmin     0       UNSAT
+dynamic: 00. check R8_D1Preserved           0       UNSAT
+dynamic: 01. check R9_OnlyAdminReopens      0       UNSAT
+dynamic: 02. check R2_Reachable             0    1/1     SAT
+dynamic: 03. check R3_Reachable             0       UNSAT
+dynamic: 04. check R5_Reachable             0       UNSAT
+### M2_assign_no_team_check  (target: R5_AssignTargetInTeam R8_D1Preserved)
+static: 00. check R1_CustomerOnlyOwn       0       UNSAT
+static: 01. check R2_ClosedOnlyViewReopenDelete     0       UNSAT
+static: 02. check R3_AgentOnlyOwnTeam      0       UNSAT
+static: 03. check R4_DeleteReopenAdminOnly     0       UNSAT
+static: 04. check R5_AssignTargetInTeam     0    1/1     SAT
+static: 05. check R6_SomeoneCanClose       0       UNSAT
+static: 06. check R7_EditorIsOwnerAssigneeOrAdmin     0       UNSAT
+dynamic: 00. check R8_D1Preserved           0    1/1     SAT
+dynamic: 01. check R9_OnlyAdminReopens      0       UNSAT
+dynamic: 02. check R2_Reachable             0       UNSAT
+dynamic: 03. check R3_Reachable             0       UNSAT
+dynamic: 04. check R5_Reachable             0    1/1     SAT
+### M3_view_assignee_cross_team  (target: R3_Reachable)
+static: 00. check R1_CustomerOnlyOwn       0       UNSAT
+static: 01. check R2_ClosedOnlyViewReopenDelete     0       UNSAT
+static: 02. check R3_AgentOnlyOwnTeam      0       UNSAT
+static: 03. check R4_DeleteReopenAdminOnly     0       UNSAT
+static: 04. check R5_AssignTargetInTeam     0    1/1     SAT
+static: 05. check R6_SomeoneCanClose       0       UNSAT
+static: 06. check R7_EditorIsOwnerAssigneeOrAdmin     0       UNSAT
+dynamic: 00. check R8_D1Preserved           0    1/1     SAT
+dynamic: 01. check R9_OnlyAdminReopens      0       UNSAT
+dynamic: 02. check R2_Reachable             0       UNSAT
+dynamic: 03. check R3_Reachable             0    1/1     SAT
+dynamic: 04. check R5_Reachable             0    1/1     SAT
+### M4_customer_no_close  (target: R6_SomeoneCanClose)
+static: 00. check R1_CustomerOnlyOwn       0       UNSAT
+static: 01. check R2_ClosedOnlyViewReopenDelete     0       UNSAT
+static: 02. check R3_AgentOnlyOwnTeam      0       UNSAT
+static: 03. check R4_DeleteReopenAdminOnly     0       UNSAT
+static: 04. check R5_AssignTargetInTeam     0       UNSAT
+static: 05. check R6_SomeoneCanClose       0    1/1     SAT
+static: 06. check R7_EditorIsOwnerAssigneeOrAdmin     0       UNSAT
+dynamic: 00. check R8_D1Preserved           0       UNSAT
+dynamic: 01. check R9_OnlyAdminReopens      0       UNSAT
+dynamic: 02. check R2_Reachable             0       UNSAT
+dynamic: 03. check R3_Reachable             0       UNSAT
+dynamic: 04. check R5_Reachable             0       UNSAT
+### M5_assignee_reopen  (target: R4_DeleteReopenAdminOnly R9_OnlyAdminReopens)
+static: 00. check R1_CustomerOnlyOwn       0       UNSAT
+static: 01. check R2_ClosedOnlyViewReopenDelete     0       UNSAT
+static: 02. check R3_AgentOnlyOwnTeam      0       UNSAT
+static: 03. check R4_DeleteReopenAdminOnly     0    1/1     SAT
+static: 04. check R5_AssignTargetInTeam     0       UNSAT
+static: 05. check R6_SomeoneCanClose       0       UNSAT
+static: 06. check R7_EditorIsOwnerAssigneeOrAdmin     0       UNSAT
+dynamic: 00. check R8_D1Preserved           0       UNSAT
+dynamic: 01. check R9_OnlyAdminReopens      0    1/1     SAT
+dynamic: 02. check R2_Reachable             0       UNSAT
+dynamic: 03. check R3_Reachable             0       UNSAT
+dynamic: 04. check R5_Reachable             0       UNSAT

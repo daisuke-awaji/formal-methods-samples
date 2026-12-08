@@ -1,7 +1,7 @@
 {
   "sample": "d-z3-decision-table",
   "tool": "Z3 4.15.4 (z3-solver, Python)",
-  "verify_seconds": 0.196,
+  "verify_seconds": 0.197,
   "verify_size": "46 Z3 queries for R1-R6 on table_v1 (incl. parametric R5 over symbolic constants); 7 rules; 312 boundary/witness cases generated",
   "mutants_total": 5,
   "mutants_detected": 5,

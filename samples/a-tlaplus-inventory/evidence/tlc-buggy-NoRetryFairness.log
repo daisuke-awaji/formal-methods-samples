@@ -1,0 +1,80 @@
+TLC2 Version 2026.12.06.053005 (rev: ee917f6)
+Running breadth-first search Model-Checking with fp 61 and seed -2990407082413924536 with 1 worker on 8 cores with 7140MB heap and 64MB offheap memory [pid: 666] (Linux 6.1.189-236.400.amzn2023.aarch64.microvm aarch64, Eclipse Adoptium 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/ws/development/formal-methods-samples/samples/a-tlaplus-inventory/formal/buggy/NoRetryFairness.tla
+Parsing file /tmp/tlc-9180782599465007853/Naturals.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-9180782599465007853/Integers.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module NoRetryFairness
+Linting of module NoRetryFairness
+Starting... (2026-12-08 02:42:53)
+Implied-temporal checking--satisfiability problem has 6 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 02:42:54.
+Progress(10) at 2026-12-08 02:42:54: 1,205 states generated, 600 distinct states found, 0 states left on queue.
+Checking 6 branches of temporal properties for the complete state space with 3600 total distinct states at (2026-12-08 02:42:54)
+Error: Temporal property R8_Progress was violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+/\ remaining = 2
+/\ status = <<"new", "new", "new">>
+/\ pc = <<"idle", "idle", "idle">>
+/\ version = 0
+/\ readRem = <<0, 0, 0>>
+/\ readVer = <<0, 0, 0>>
+
+State 2: <Read(3) line 55, col 3 to line 59, col 45 of module NoRetryFairness>
+/\ remaining = 2
+/\ status = <<"new", "new", "new">>
+/\ pc = <<"idle", "idle", "read">>
+/\ version = 0
+/\ readRem = <<0, 0, 2>>
+/\ readVer = <<0, 0, 0>>
+
+State 3: <CasOk(3) line 71, col 3 to line 78, col 35 of module NoRetryFairness>
+/\ remaining = 0
+/\ status = <<"new", "new", "reserved">>
+/\ pc = <<"idle", "idle", "done">>
+/\ version = 1
+/\ readRem = <<0, 0, 2>>
+/\ readVer = <<0, 0, 0>>
+
+State 4: <Read(1) line 55, col 3 to line 59, col 45 of module NoRetryFairness>
+/\ remaining = 0
+/\ status = <<"new", "new", "reserved">>
+/\ pc = <<"read", "idle", "done">>
+/\ version = 1
+/\ readRem = <<0, 0, 2>>
+/\ readVer = <<1, 0, 0>>
+
+State 5: <Confirm(3) line 90, col 3 to line 92, col 59 of module NoRetryFairness>
+/\ remaining = 0
+/\ status = <<"new", "new", "sold">>
+/\ pc = <<"read", "idle", "done">>
+/\ version = 1
+/\ readRem = <<0, 0, 2>>
+/\ readVer = <<1, 0, 0>>
+
+State 6: <Read(2) line 55, col 3 to line 59, col 45 of module NoRetryFairness>
+/\ remaining = 0
+/\ status = <<"new", "new", "sold">>
+/\ pc = <<"read", "read", "done">>
+/\ version = 1
+/\ readRem = <<0, 0, 2>>
+/\ readVer = <<1, 1, 0>>
+
+State 7: <Reject(2) line 63, col 3 to line 67, col 55 of module NoRetryFairness>
+/\ remaining = 0
+/\ status = <<"new", "rejected", "sold">>
+/\ pc = <<"read", "done", "done">>
+/\ version = 1
+/\ readRem = <<0, 0, 2>>
+/\ readVer = <<1, 1, 0>>
+
+State 8: Stuttering
+Finished checking temporal properties in 00s at 2026-12-08 02:42:54
+1205 states generated, 600 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 10.
+Finished in 00s at (2026-12-08 02:42:54)
