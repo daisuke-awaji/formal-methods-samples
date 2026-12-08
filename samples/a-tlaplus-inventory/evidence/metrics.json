@@ -1,0 +1,14 @@
+{
+  "sample": "a-tlaplus-inventory",
+  "tool": "TLC 2026.12.06.053005",
+  "verify_seconds": 1.59,
+  "verify_size": "MCInventory: 600 distinct states (Stock=2, Qty=<<1,1,2>>); MCInventory3: 786 distinct states (Stock=3, Qty=<<1,2,2>>)",
+  "mutants_total": 4,
+  "mutants_detected": 4,
+  "conformance_tests": 9,
+  "conformance_passed": 9,
+  "loc_spec": 34,
+  "loc_formal": 180,
+  "loc_impl": 189,
+  "loc_test": 237
+}

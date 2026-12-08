@@ -1,0 +1,7 @@
+00. check R8_D1Preserved           0       UNSAT
+01. check R9_OnlyAdminReopens      0       UNSAT
+02. check R2_Reachable             0       UNSAT
+03. check R3_Reachable             0       UNSAT
+04. check R5_Reachable             0       UNSAT
+05. run   Lifecycle                0    1/1     SAT
+06. run   SampleTraces             0    1/1     SAT

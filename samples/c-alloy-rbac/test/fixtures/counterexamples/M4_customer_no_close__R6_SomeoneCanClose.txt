@@ -1,0 +1,34 @@
+---Trace---
+------State 0 (loop)-------
+univ={world/Ticket$0, world/Ticket$1, world/rules/CustomerR$0, world/rules/AgentR$0, world/rules/AdminR$0, world/rules/Open$0, world/rules/InProgress$0, world/rules/Closed$0, world/rules/View$0, world/rules/Comment$0, world/rules/Edit$0, world/rules/Assign$0, world/rules/Close$0, world/rules/Reopen$0, world/rules/Delete$0, world/rules/Team$0, world/rules/User$0, world/rules/User$1, world/rules/User$2, world/rules/User$3, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7}
+Int={-8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7}
+seq/Int={0, 1, 2, 3}
+String={}
+none={}
+world/Ticket={world/Ticket$0, world/Ticket$1}
+world/Ticket<:owner={world/Ticket$0->world/rules/User$3, world/Ticket$1->world/rules/User$3}
+world/Ticket<:team={world/Ticket$0->world/rules/Team$0, world/Ticket$1->world/rules/Team$0}
+world/Ticket<:status={world/Ticket$0->world/rules/Open$0, world/Ticket$1->world/rules/InProgress$0}
+world/Ticket<:assignee={}
+world/rules/CustomerR={world/rules/CustomerR$0}
+world/rules/AgentR={world/rules/AgentR$0}
+world/rules/AdminR={world/rules/AdminR$0}
+world/rules/Role={world/rules/CustomerR$0, world/rules/AgentR$0, world/rules/AdminR$0}
+world/rules/Open={world/rules/Open$0}
+world/rules/InProgress={world/rules/InProgress$0}
+world/rules/Closed={world/rules/Closed$0}
+world/rules/Status={world/rules/Open$0, world/rules/InProgress$0, world/rules/Closed$0}
+world/rules/View={world/rules/View$0}
+world/rules/Comment={world/rules/Comment$0}
+world/rules/Edit={world/rules/Edit$0}
+world/rules/Assign={world/rules/Assign$0}
+world/rules/Close={world/rules/Close$0}
+world/rules/Reopen={world/rules/Reopen$0}
+world/rules/Delete={world/rules/Delete$0}
+world/rules/Action={world/rules/View$0, world/rules/Comment$0, world/rules/Edit$0, world/rules/Assign$0, world/rules/Close$0, world/rules/Reopen$0, world/rules/Delete$0}
+world/rules/Team={world/rules/Team$0}
+world/rules/User={world/rules/User$0, world/rules/User$1, world/rules/User$2, world/rules/User$3}
+world/rules/User<:role={world/rules/User$0->world/rules/AgentR$0, world/rules/User$1->world/rules/AgentR$0, world/rules/User$2->world/rules/AgentR$0, world/rules/User$3->world/rules/CustomerR$0}
+world/rules/User<:team={world/rules/User$0->world/rules/Team$0, world/rules/User$1->world/rules/Team$0, world/rules/User$2->world/rules/Team$0}
+skolem $R6_SomeoneCanClose_t={world/Ticket$1}
+

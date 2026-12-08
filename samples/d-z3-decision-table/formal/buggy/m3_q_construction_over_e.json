@@ -1,0 +1,188 @@
+{
+  "name": "m3_q_construction_over_e",
+  "mutation": "Q(Construction) を 60,000,000 に上げる（E を超える）",
+  "expect_violations": [
+    "R5"
+  ],
+  "amount_min": 0,
+  "amount_max": 1000000000000,
+  "constants": {
+    "S": {
+      "Goods": 500000,
+      "Service": 1000000,
+      "Construction": 2000000
+    },
+    "Q": {
+      "Goods": 5000000,
+      "Service": 10000000,
+      "Construction": 60000000
+    },
+    "E": 50000000,
+    "D": 100000000
+  },
+  "macros": {
+    "U": {
+      "and": [
+        "urgent",
+        {
+          "le": [
+            "amount",
+            "E"
+          ]
+        }
+      ]
+    }
+  },
+  "rules": [
+    {
+      "id": "T1",
+      "when": {
+        "le": [
+          "amount",
+          "S"
+        ]
+      },
+      "then": "SmallDirect"
+    },
+    {
+      "id": "T2",
+      "when": {
+        "and": [
+          {
+            "gt": [
+              "amount",
+              "S"
+            ]
+          },
+          "U"
+        ]
+      },
+      "then": "EmergencyDirect"
+    },
+    {
+      "id": "T3",
+      "when": {
+        "and": [
+          {
+            "gt": [
+              "amount",
+              "S"
+            ]
+          },
+          "sole_source",
+          {
+            "not": "U"
+          }
+        ]
+      },
+      "then": "SoleDirect"
+    },
+    {
+      "id": "T4",
+      "when": {
+        "and": [
+          {
+            "gt": [
+              "amount",
+              "S"
+            ]
+          },
+          {
+            "le": [
+              "amount",
+              "Q"
+            ]
+          },
+          {
+            "not": "urgent"
+          },
+          {
+            "not": "sole_source"
+          }
+        ]
+      },
+      "then": "Quotation"
+    },
+    {
+      "id": "T5",
+      "when": {
+        "and": [
+          {
+            "eq": [
+              "category",
+              "Construction"
+            ]
+          },
+          {
+            "gt": [
+              "amount",
+              "Q"
+            ]
+          },
+          {
+            "le": [
+              "amount",
+              "D"
+            ]
+          },
+          {
+            "not": "sole_source"
+          },
+          {
+            "not": "U"
+          }
+        ]
+      },
+      "then": "DesignatedTender"
+    },
+    {
+      "id": "T6",
+      "when": {
+        "and": [
+          {
+            "eq": [
+              "category",
+              "Construction"
+            ]
+          },
+          {
+            "gt": [
+              "amount",
+              "D"
+            ]
+          },
+          {
+            "not": "sole_source"
+          }
+        ]
+      },
+      "then": "GeneralTender"
+    },
+    {
+      "id": "T7",
+      "when": {
+        "and": [
+          {
+            "ne": [
+              "category",
+              "Construction"
+            ]
+          },
+          {
+            "gt": [
+              "amount",
+              "Q"
+            ]
+          },
+          {
+            "not": "sole_source"
+          },
+          {
+            "not": "U"
+          }
+        ]
+      },
+      "then": "GeneralTender"
+    }
+  ]
+}

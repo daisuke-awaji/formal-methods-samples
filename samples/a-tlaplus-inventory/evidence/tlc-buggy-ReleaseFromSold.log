@@ -1,0 +1,58 @@
+TLC2 Version 2026.12.06.053005 (rev: ee917f6)
+Running breadth-first search Model-Checking with fp 35 and seed 8927469398777332925 with 1 worker on 8 cores with 7140MB heap and 64MB offheap memory [pid: 600] (Linux 6.1.189-236.400.amzn2023.aarch64.microvm aarch64, Eclipse Adoptium 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/ws/development/formal-methods-samples/samples/a-tlaplus-inventory/formal/buggy/ReleaseFromSold.tla
+Parsing file /tmp/tlc-9626216949321485336/Naturals.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-9626216949321485336/Integers.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module ReleaseFromSold
+Linting of module ReleaseFromSold
+Starting... (2026-12-08 02:42:52)
+Implied-temporal checking--satisfiability problem has 6 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 02:42:52.
+Error: Action property R4_Transitions is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ remaining = 2
+/\ status = <<"new", "new", "new">>
+/\ pc = <<"idle", "idle", "idle">>
+/\ version = 0
+/\ readRem = <<0, 0, 0>>
+/\ readVer = <<0, 0, 0>>
+
+State 2: <Read(1) line 55, col 3 to line 59, col 45 of module ReleaseFromSold>
+/\ remaining = 2
+/\ status = <<"new", "new", "new">>
+/\ pc = <<"read", "idle", "idle">>
+/\ version = 0
+/\ readRem = <<2, 0, 0>>
+/\ readVer = <<0, 0, 0>>
+
+State 3: <CasOk(1) line 71, col 3 to line 78, col 35 of module ReleaseFromSold>
+/\ remaining = 1
+/\ status = <<"reserved", "new", "new">>
+/\ pc = <<"done", "idle", "idle">>
+/\ version = 1
+/\ readRem = <<2, 0, 0>>
+/\ readVer = <<0, 0, 0>>
+
+State 4: <Confirm(1) line 90, col 3 to line 92, col 59 of module ReleaseFromSold>
+/\ remaining = 1
+/\ status = <<"sold", "new", "new">>
+/\ pc = <<"done", "idle", "idle">>
+/\ version = 1
+/\ readRem = <<2, 0, 0>>
+/\ readVer = <<0, 0, 0>>
+
+State 5: <Release(1) line 97, col 3 to line 101, col 39 of module ReleaseFromSold>
+/\ remaining = 2
+/\ status = <<"released", "new", "new">>
+/\ pc = <<"done", "idle", "idle">>
+/\ version = 2
+/\ readRem = <<2, 0, 0>>
+/\ readVer = <<0, 0, 0>>
+
+35 states generated, 29 distinct states found, 18 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s at (2026-12-08 02:42:53)

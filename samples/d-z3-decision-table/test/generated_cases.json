@@ -1,0 +1,2502 @@
+{
+ "table": "table_v1.json",
+ "count": 312,
+ "cases": [
+  {
+   "category": "Goods",
+   "amount": 0,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Goods",
+   "amount": 0,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Goods",
+   "amount": 0,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Goods",
+   "amount": 0,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Service",
+   "amount": 0,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Service",
+   "amount": 0,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Service",
+   "amount": 0,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Service",
+   "amount": 0,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Construction",
+   "amount": 0,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Construction",
+   "amount": 0,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Construction",
+   "amount": 0,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Construction",
+   "amount": 0,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "witness:T1"
+  },
+  {
+   "category": "Goods",
+   "amount": 500001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "witness:T2"
+  },
+  {
+   "category": "Goods",
+   "amount": 500001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "witness:T2"
+  },
+  {
+   "category": "Service",
+   "amount": 1000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "witness:T2"
+  },
+  {
+   "category": "Service",
+   "amount": 1000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "witness:T2"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "witness:T2"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "witness:T2"
+  },
+  {
+   "category": "Goods",
+   "amount": 500001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "witness:T3"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "witness:T3"
+  },
+  {
+   "category": "Service",
+   "amount": 1000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "witness:T3"
+  },
+  {
+   "category": "Service",
+   "amount": 50000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "witness:T3"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "witness:T3"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "witness:T3"
+  },
+  {
+   "category": "Goods",
+   "amount": 500001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "witness:T4"
+  },
+  {
+   "category": "Service",
+   "amount": 1000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "witness:T4"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "witness:T4"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "witness:T5"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "witness:T5"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "witness:T6"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "witness:T6"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "witness:T7"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "witness:T7"
+  },
+  {
+   "category": "Service",
+   "amount": 10000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "witness:T7"
+  },
+  {
+   "category": "Service",
+   "amount": 50000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "witness:T7"
+  },
+  {
+   "category": "Goods",
+   "amount": 499999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 499999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 499999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 499999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 499999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 499999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 499999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 499999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 499999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 499999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 499999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 499999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 500000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 500000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 500000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 500000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 500000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 500000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 500000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 500000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 500000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 500000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 500000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 500000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 500001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 500001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 500001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 500001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 500001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 500001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 500001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 500001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Goods)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 1999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 1999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 1999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 1999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 1999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 2000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 2000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 2000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 2000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 2000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SmallDirect",
+   "origin": "boundary:S(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 2000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 2000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 2000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 2000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 2000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:S(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 4999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 4999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 4999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 4999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 4999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 4999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 4999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 4999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 4999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 4999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 4999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 4999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 5000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 5000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 5000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Service",
+   "amount": 5000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 5000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 5000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 5000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 5000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 5000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 5000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Goods)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 9999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 9999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 9999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 9999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 9999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 9999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 9999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 9999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 9999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 9999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 9999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 9999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 10000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 10000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 10000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Service",
+   "amount": 10000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 10000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 10000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 10000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 10000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 10000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Service)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 19999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 19999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 19999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 19999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 19999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 19999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 19999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Service",
+   "amount": 19999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 19999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 19999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 19999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 19999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 20000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 20000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 20000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Service",
+   "amount": 20000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "Quotation",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 20000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 20000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 20000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 20000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Service",
+   "amount": 20000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 20000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:Q(Construction)+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 49999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 49999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 49999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 49999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Service",
+   "amount": 49999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Service",
+   "amount": 49999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Service",
+   "amount": 49999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Service",
+   "amount": 49999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 49999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 49999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 49999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 49999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Service",
+   "amount": 50000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Service",
+   "amount": 50000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Service",
+   "amount": 50000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Service",
+   "amount": 50000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "EmergencyDirect",
+   "origin": "boundary:E"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:E+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 50000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E+1"
+  },
+  {
+   "category": "Service",
+   "amount": 50000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:E+1"
+  },
+  {
+   "category": "Service",
+   "amount": 50000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:E+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 50000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:E+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 99999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 99999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 99999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 99999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Service",
+   "amount": 99999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Service",
+   "amount": 99999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Service",
+   "amount": 99999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Service",
+   "amount": 99999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 99999999,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 99999999,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 99999999,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Construction",
+   "amount": 99999999,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D-1"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Service",
+   "amount": 100000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Service",
+   "amount": 100000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Service",
+   "amount": 100000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Service",
+   "amount": 100000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "DesignatedTender",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 100000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Service",
+   "amount": 100000001,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Service",
+   "amount": 100000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Service",
+   "amount": 100000001,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Service",
+   "amount": 100000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000001,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Construction",
+   "amount": 100000001,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:D+1"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Goods",
+   "amount": 1000000000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Service",
+   "amount": 1000000000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000000000,
+   "urgent": false,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000000000,
+   "urgent": false,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000000000,
+   "urgent": true,
+   "sole_source": false,
+   "expected": "GeneralTender",
+   "origin": "boundary:max"
+  },
+  {
+   "category": "Construction",
+   "amount": 1000000000000,
+   "urgent": true,
+   "sole_source": true,
+   "expected": "SoleDirect",
+   "origin": "boundary:max"
+  }
+ ]
+}

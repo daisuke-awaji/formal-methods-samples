@@ -1,0 +1,186 @@
+TLC2 Version 2026.12.06.053005 (rev: ee917f6)
+Running breadth-first search Model-Checking with fp 49 and seed 764155971504340381 with 1 worker on 8 cores with 7140MB heap and 64MB offheap memory [pid: 742] (Linux 6.1.189-236.400.amzn2023.aarch64.microvm aarch64, Eclipse Adoptium 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/tla-trace-lLLL0S/TraceS2Naive.tla
+Parsing file /tmp/tla-trace-lLLL0S/Inventory.tla
+Parsing file /tmp/tlc-10247741526445020957/Sequences.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-10247741526445020957/TLC.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-10247741526445020957/Naturals.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-10247741526445020957/Integers.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-10247741526445020957/FiniteSets.tla (jar:file:/tmp/fmtools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Inventory
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module TraceS2Naive
+Linting of module Inventory
+Linting of module TraceS2Naive
+Starting... (2026-12-08 02:42:56)
+Computing initial states...
+Computed 2 initial states...
+Computed 4 initial states...
+Computed 8 initial states...
+Computed 16 initial states...
+Computed 32 initial states...
+Computed 64 initial states...
+Computed 128 initial states...
+Finished computing initial states: 150 distinct states generated at 2026-12-08 02:42:56.
+<<"VERDICT", 31, TRUE, 0, TRUE>>
+<<"VERDICT", 80, TRUE, 0, TRUE>>
+<<"VERDICT", 102, TRUE, 0, TRUE>>
+<<"VERDICT", 150, TRUE, 0, TRUE>>
+<<"VERDICT", 1, TRUE, 0, TRUE>>
+<<"VERDICT", 2, FALSE, 7, TRUE>>
+<<"VERDICT", 4, FALSE, 5, TRUE>>
+<<"VERDICT", 8, TRUE, 0, TRUE>>
+<<"VERDICT", 9, TRUE, 0, TRUE>>
+<<"VERDICT", 11, FALSE, 6, TRUE>>
+<<"VERDICT", 12, FALSE, 5, TRUE>>
+<<"VERDICT", 13, FALSE, 7, TRUE>>
+<<"VERDICT", 14, TRUE, 0, TRUE>>
+<<"VERDICT", 15, FALSE, 6, TRUE>>
+<<"VERDICT", 16, FALSE, 4, TRUE>>
+<<"VERDICT", 18, TRUE, 0, TRUE>>
+<<"VERDICT", 20, FALSE, 4, TRUE>>
+<<"VERDICT", 21, FALSE, 6, TRUE>>
+<<"VERDICT", 22, FALSE, 6, TRUE>>
+<<"VERDICT", 23, FALSE, 4, TRUE>>
+<<"VERDICT", 25, TRUE, 0, TRUE>>
+<<"VERDICT", 26, TRUE, 0, TRUE>>
+<<"VERDICT", 29, TRUE, 0, TRUE>>
+<<"VERDICT", 32, FALSE, 4, TRUE>>
+<<"VERDICT", 33, TRUE, 0, TRUE>>
+<<"VERDICT", 34, FALSE, 4, TRUE>>
+<<"VERDICT", 36, FALSE, 7, TRUE>>
+<<"VERDICT", 37, FALSE, 7, TRUE>>
+<<"VERDICT", 38, FALSE, 7, TRUE>>
+<<"VERDICT", 40, FALSE, 5, TRUE>>
+<<"VERDICT", 46, FALSE, 4, TRUE>>
+<<"VERDICT", 50, TRUE, 0, TRUE>>
+<<"VERDICT", 51, FALSE, 4, TRUE>>
+<<"VERDICT", 52, FALSE, 4, TRUE>>
+<<"VERDICT", 54, TRUE, 0, TRUE>>
+<<"VERDICT", 60, TRUE, 0, TRUE>>
+<<"VERDICT", 63, TRUE, 0, TRUE>>
+<<"VERDICT", 65, FALSE, 6, TRUE>>
+<<"VERDICT", 68, FALSE, 4, TRUE>>
+<<"VERDICT", 78, TRUE, 0, TRUE>>
+<<"VERDICT", 82, FALSE, 4, TRUE>>
+<<"VERDICT", 83, FALSE, 7, TRUE>>
+<<"VERDICT", 85, FALSE, 5, TRUE>>
+<<"VERDICT", 89, TRUE, 0, TRUE>>
+<<"VERDICT", 90, TRUE, 0, TRUE>>
+<<"VERDICT", 94, FALSE, 6, TRUE>>
+<<"VERDICT", 95, FALSE, 6, TRUE>>
+<<"VERDICT", 96, FALSE, 7, TRUE>>
+<<"VERDICT", 98, FALSE, 5, TRUE>>
+<<"VERDICT", 100, FALSE, 4, TRUE>>
+<<"VERDICT", 103, TRUE, 0, TRUE>>
+<<"VERDICT", 104, TRUE, 0, TRUE>>
+<<"VERDICT", 106, TRUE, 0, TRUE>>
+<<"VERDICT", 111, FALSE, 5, TRUE>>
+<<"VERDICT", 112, TRUE, 0, TRUE>>
+<<"VERDICT", 120, FALSE, 6, TRUE>>
+<<"VERDICT", 124, FALSE, 4, TRUE>>
+<<"VERDICT", 126, FALSE, 5, TRUE>>
+<<"VERDICT", 127, FALSE, 7, TRUE>>
+<<"VERDICT", 129, FALSE, 4, TRUE>>
+<<"VERDICT", 131, TRUE, 0, TRUE>>
+<<"VERDICT", 135, FALSE, 5, TRUE>>
+<<"VERDICT", 136, TRUE, 0, TRUE>>
+<<"VERDICT", 138, FALSE, 6, TRUE>>
+<<"VERDICT", 139, FALSE, 5, TRUE>>
+<<"VERDICT", 140, FALSE, 5, TRUE>>
+<<"VERDICT", 141, FALSE, 7, TRUE>>
+<<"VERDICT", 142, TRUE, 0, TRUE>>
+<<"VERDICT", 146, TRUE, 0, TRUE>>
+<<"VERDICT", 148, TRUE, 0, TRUE>>
+<<"VERDICT", 3, FALSE, 4, TRUE>>
+<<"VERDICT", 5, FALSE, 4, TRUE>>
+<<"VERDICT", 6, FALSE, 7, TRUE>>
+<<"VERDICT", 7, FALSE, 6, TRUE>>
+<<"VERDICT", 10, FALSE, 6, TRUE>>
+<<"VERDICT", 17, FALSE, 6, TRUE>>
+<<"VERDICT", 19, FALSE, 6, TRUE>>
+<<"VERDICT", 24, FALSE, 7, TRUE>>
+<<"VERDICT", 27, FALSE, 5, TRUE>>
+<<"VERDICT", 28, FALSE, 5, TRUE>>
+<<"VERDICT", 30, FALSE, 6, TRUE>>
+<<"VERDICT", 35, FALSE, 5, TRUE>>
+<<"VERDICT", 39, FALSE, 5, TRUE>>
+<<"VERDICT", 41, FALSE, 6, TRUE>>
+<<"VERDICT", 42, FALSE, 5, TRUE>>
+<<"VERDICT", 43, FALSE, 5, TRUE>>
+<<"VERDICT", 44, FALSE, 6, TRUE>>
+<<"VERDICT", 45, FALSE, 5, TRUE>>
+<<"VERDICT", 47, FALSE, 8, TRUE>>
+<<"VERDICT", 48, FALSE, 5, TRUE>>
+<<"VERDICT", 49, FALSE, 6, TRUE>>
+<<"VERDICT", 53, FALSE, 8, TRUE>>
+<<"VERDICT", 55, FALSE, 6, TRUE>>
+<<"VERDICT", 56, FALSE, 6, TRUE>>
+<<"VERDICT", 57, FALSE, 5, TRUE>>
+<<"VERDICT", 58, FALSE, 4, TRUE>>
+<<"VERDICT", 59, FALSE, 6, TRUE>>
+<<"VERDICT", 61, FALSE, 6, TRUE>>
+<<"VERDICT", 62, FALSE, 4, TRUE>>
+<<"VERDICT", 64, FALSE, 5, TRUE>>
+<<"VERDICT", 66, FALSE, 6, TRUE>>
+<<"VERDICT", 67, FALSE, 5, TRUE>>
+<<"VERDICT", 69, TRUE, 0, TRUE>>
+<<"VERDICT", 70, FALSE, 4, TRUE>>
+<<"VERDICT", 71, FALSE, 6, TRUE>>
+<<"VERDICT", 72, TRUE, 0, TRUE>>
+<<"VERDICT", 73, FALSE, 8, TRUE>>
+<<"VERDICT", 74, FALSE, 6, TRUE>>
+<<"VERDICT", 75, FALSE, 5, TRUE>>
+<<"VERDICT", 76, FALSE, 4, TRUE>>
+<<"VERDICT", 77, FALSE, 5, TRUE>>
+<<"VERDICT", 79, FALSE, 4, TRUE>>
+<<"VERDICT", 81, FALSE, 5, TRUE>>
+<<"VERDICT", 84, FALSE, 4, TRUE>>
+<<"VERDICT", 86, FALSE, 5, TRUE>>
+<<"VERDICT", 87, FALSE, 4, TRUE>>
+<<"VERDICT", 88, FALSE, 8, TRUE>>
+<<"VERDICT", 91, FALSE, 6, TRUE>>
+<<"VERDICT", 92, FALSE, 5, TRUE>>
+<<"VERDICT", 93, FALSE, 5, TRUE>>
+<<"VERDICT", 97, FALSE, 6, TRUE>>
+<<"VERDICT", 99, FALSE, 5, TRUE>>
+<<"VERDICT", 101, FALSE, 5, TRUE>>
+<<"VERDICT", 105, FALSE, 5, TRUE>>
+<<"VERDICT", 107, TRUE, 0, TRUE>>
+<<"VERDICT", 108, FALSE, 6, TRUE>>
+<<"VERDICT", 109, FALSE, 6, TRUE>>
+<<"VERDICT", 110, FALSE, 4, TRUE>>
+<<"VERDICT", 113, FALSE, 5, TRUE>>
+<<"VERDICT", 114, FALSE, 4, TRUE>>
+<<"VERDICT", 115, FALSE, 5, TRUE>>
+<<"VERDICT", 116, FALSE, 6, TRUE>>
+<<"VERDICT", 117, FALSE, 5, TRUE>>
+<<"VERDICT", 118, FALSE, 7, TRUE>>
+<<"VERDICT", 119, FALSE, 5, TRUE>>
+<<"VERDICT", 121, FALSE, 8, TRUE>>
+<<"VERDICT", 122, FALSE, 7, TRUE>>
+<<"VERDICT", 123, FALSE, 4, TRUE>>
+<<"VERDICT", 125, FALSE, 4, TRUE>>
+<<"VERDICT", 128, FALSE, 5, TRUE>>
+<<"VERDICT", 130, FALSE, 5, TRUE>>
+<<"VERDICT", 132, FALSE, 4, TRUE>>
+<<"VERDICT", 133, FALSE, 4, TRUE>>
+<<"VERDICT", 134, FALSE, 5, TRUE>>
+<<"VERDICT", 137, FALSE, 6, TRUE>>
+<<"VERDICT", 143, FALSE, 6, TRUE>>
+<<"VERDICT", 144, FALSE, 5, TRUE>>
+<<"VERDICT", 145, FALSE, 6, TRUE>>
+<<"VERDICT", 147, FALSE, 5, TRUE>>
+<<"VERDICT", 149, FALSE, 7, TRUE>>
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 0.0
+1426 states generated, 1426 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 10.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 1 and the 95th percentile is 1).
+Finished in 00s at (2026-12-08 02:42:56)

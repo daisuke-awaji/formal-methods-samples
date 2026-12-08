@@ -1,0 +1,14 @@
+formal/buggy/M2_bsearch_hi_mid_minus_1.dfy(264,26): Error: this invariant could not be proved to be maintained by the loop
+ Related message: loop invariant violation
+    |
+264 |         invariant 0 <= lo <= hi <= |hist|
+    |                           ^^
+
+formal/buggy/M2_bsearch_hi_mid_minus_1.dfy(266,18): Error: this invariant could not be proved to be maintained by the loop
+ Related message: loop invariant violation
+    |
+266 |         invariant forall k :: hi <= k < |hist| ==> hist[k].seqNo >= s
+    |                   ^^^^^^
+
+
+Dafny program verifier finished with 22 verified, 2 errors

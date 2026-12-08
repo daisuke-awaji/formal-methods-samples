@@ -1,0 +1,21 @@
+# S2 impl: 150 traces OK; with CasFail=118 Release=90 Reject=128
+# S2 naive: 118/150 traces rejected by TLC (all with a stale write)
+# S3 impl: 150 traces OK; with CasFail=127 Release=104 Reject=105
+# S3 naive: 127/150 traces rejected by TLC (all with a stale write)
+✔ trace_S2_impl_satisfies_Next: 150 seeded runs of the CAS implementation are behaviours of Inventory (1015.905025ms)
+✔ trace_S2_naive_rejected: TLC rejects naive.js traces that contain a lost update (1006.133812ms)
+✔ trace_S3_impl_satisfies_Next: 150 seeded runs of the CAS implementation are behaviours of Inventory (1047.366373ms)
+✔ trace_S3_naive_rejected: TLC rejects naive.js traces that contain a lost update (931.89788ms)
+✔ trace_handmade_lost_update_rejected: the R1/R2 counterexample schedule of NaiveWrite fails in TLC (515.01645ms)
+✔ trace_checker_sanity: tampered traces are rejected (wrong Init, skipped step, R7 without return) (542.828411ms)
+✔ impl_determinism: the same seed gives the same JSON Lines trace (0.428153ms)
+✔ impl_store_cas: compareAndSet succeeds only on the current version and bumps it (0.527647ms)
+✔ impl_illegal_transitions: terminal states and wrong steps throw (R4) (0.668097ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5123.58288

@@ -1,0 +1,179 @@
+TAP version 13
+# \# differential-stats {"sequences":1200,"ops":24583,"results":{"SameAccount":4739,"InsufficientFunds":4019,"InvalidAccount":5014,"Ok":8889,"InvalidAmount":1922}}
+# Subtest: differential: sequences 0..99 (seed 20261208)
+ok 1 - differential: sequences 0..99 (seed 20261208)
+  ---
+  duration_ms: 45.127494
+  type: 'test'
+  ...
+# Subtest: differential: sequences 100..199 (seed 20261208)
+ok 2 - differential: sequences 100..199 (seed 20261208)
+  ---
+  duration_ms: 30.666521
+  type: 'test'
+  ...
+# Subtest: differential: sequences 200..299 (seed 20261208)
+ok 3 - differential: sequences 200..299 (seed 20261208)
+  ---
+  duration_ms: 25.579597
+  type: 'test'
+  ...
+# Subtest: differential: sequences 300..399 (seed 20261208)
+ok 4 - differential: sequences 300..399 (seed 20261208)
+  ---
+  duration_ms: 22.911438
+  type: 'test'
+  ...
+# Subtest: differential: sequences 400..499 (seed 20261208)
+ok 5 - differential: sequences 400..499 (seed 20261208)
+  ---
+  duration_ms: 21.983008
+  type: 'test'
+  ...
+# Subtest: differential: sequences 500..599 (seed 20261208)
+ok 6 - differential: sequences 500..599 (seed 20261208)
+  ---
+  duration_ms: 24.728188
+  type: 'test'
+  ...
+# Subtest: differential: sequences 600..699 (seed 20261208)
+ok 7 - differential: sequences 600..699 (seed 20261208)
+  ---
+  duration_ms: 24.013175
+  type: 'test'
+  ...
+# Subtest: differential: sequences 700..799 (seed 20261208)
+ok 8 - differential: sequences 700..799 (seed 20261208)
+  ---
+  duration_ms: 23.33056
+  type: 'test'
+  ...
+# Subtest: differential: sequences 800..899 (seed 20261208)
+ok 9 - differential: sequences 800..899 (seed 20261208)
+  ---
+  duration_ms: 21.286776
+  type: 'test'
+  ...
+# Subtest: differential: sequences 900..999 (seed 20261208)
+ok 10 - differential: sequences 900..999 (seed 20261208)
+  ---
+  duration_ms: 19.03623
+  type: 'test'
+  ...
+# Subtest: differential: sequences 1000..1099 (seed 20261208)
+ok 11 - differential: sequences 1000..1099 (seed 20261208)
+  ---
+  duration_ms: 19.197268
+  type: 'test'
+  ...
+# Subtest: differential: sequences 1100..1199 (seed 20261208)
+ok 12 - differential: sequences 1100..1199 (seed 20261208)
+  ---
+  duration_ms: 20.295799
+  type: 'test'
+  ...
+# Subtest: differential: every result kind was exercised
+ok 13 - differential: every result kind was exercised
+  ---
+  duration_ms: 0.853897
+  type: 'test'
+  ...
+# Subtest: R1 deposit: valid id and amount increases balance
+ok 14 - R1 deposit: valid id and amount increases balance
+  ---
+  duration_ms: 2.035858
+  type: 'test'
+  ...
+# Subtest: R2 withdraw: succeeds when balance >= amount (exact balance included)
+ok 15 - R2 withdraw: succeeds when balance >= amount (exact balance included)
+  ---
+  duration_ms: 0.45233
+  type: 'test'
+  ...
+# Subtest: R2 withdraw: InsufficientFunds when balance < amount
+ok 16 - R2 withdraw: InsufficientFunds when balance < amount
+  ---
+  duration_ms: 0.333364
+  type: 'test'
+  ...
+# Subtest: R3 transfer: moves amount between distinct accounts
+ok 17 - R3 transfer: moves amount between distinct accounts
+  ---
+  duration_ms: 0.431627
+  type: 'test'
+  ...
+# Subtest: R3 transfer: from = to fails with SameAccount
+ok 18 - R3 transfer: from = to fails with SameAccount
+  ---
+  duration_ms: 0.223184
+  type: 'test'
+  ...
+# Subtest: R3 transfer: InsufficientFunds when from balance < amount
+ok 19 - R3 transfer: InsufficientFunds when from balance < amount
+  ---
+  duration_ms: 0.161232
+  type: 'test'
+  ...
+# Subtest: R4 failures change neither balances nor history
+ok 20 - R4 failures change neither balances nor history
+  ---
+  duration_ms: 1.316242
+  type: 'test'
+  ...
+# Subtest: R5 balances never go negative
+ok 21 - R5 balances never go negative
+  ---
+  duration_ms: 0.463607
+  type: 'test'
+  ...
+# Subtest: R6 total: transfer preserves it, deposit adds, withdraw subtracts
+ok 22 - R6 total: transfer preserves it, deposit adds, withdraw subtracts
+  ---
+  duration_ms: 0.685228
+  type: 'test'
+  ...
+# Subtest: R7 accounts not involved are untouched
+ok 23 - R7 accounts not involved are untouched
+  ---
+  duration_ms: 0.780555
+  type: 'test'
+  ...
+# Subtest: R8 balances equal replay of history from zero
+ok 24 - R8 balances equal replay of history from zero
+  ---
+  duration_ms: 0.424182
+  type: 'test'
+  ...
+# Subtest: R9 history is append-only with gapless seq 1,2,3,...
+ok 25 - R9 history is append-only with gapless seq 1,2,3,...
+  ---
+  duration_ms: 0.255538
+  type: 'test'
+  ...
+# Subtest: R10 FindFirstAtOrAfter: empty history returns 0
+ok 26 - R10 FindFirstAtOrAfter: empty history returns 0
+  ---
+  duration_ms: 0.853185
+  type: 'test'
+  ...
+# Subtest: R10 FindFirstAtOrAfter: boundaries and split property
+ok 27 - R10 FindFirstAtOrAfter: boundaries and split property
+  ---
+  duration_ms: 0.690154
+  type: 'test'
+  ...
+# Subtest: R11 error priority: InvalidAccount > SameAccount > InvalidAmount > InsufficientFunds
+ok 28 - R11 error priority: InvalidAccount > SameAccount > InvalidAmount > InsufficientFunds
+  ---
+  duration_ms: 0.166583
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 355.277115

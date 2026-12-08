@@ -1,0 +1,16 @@
+{
+  "sample": "b-dafny-ledger",
+  "tool": "Dafny 4.11.0 (Z3 4.15.4)",
+  "verify_seconds": 1.95,
+  "verify_size": "23 verification tasks / 356 isolated assertions (proof obligations), 0 errors",
+  "mutants_total": 4,
+  "mutants_detected": 4,
+  "conformance_tests": 28,
+  "conformance_passed": 28,
+  "random_sequences": 1200,
+  "random_operations": 24583,
+  "loc_spec": 37,
+  "loc_formal": 254,
+  "loc_impl": 122,
+  "loc_test": 276
+}

@@ -1,0 +1,13 @@
+{
+  "oracle": "oracle.jsonl",
+  "byTickets": {
+    "0": 100,
+    "1": 240,
+    "2": 1770,
+    "3": 11648
+  },
+  "instances": 13758,
+  "decisions": 1527552,
+  "allowed": 285043,
+  "mismatches": 0
+}

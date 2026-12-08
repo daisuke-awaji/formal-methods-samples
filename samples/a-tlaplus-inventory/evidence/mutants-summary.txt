@@ -1,0 +1,4 @@
+NaiveWrite: Error: Invariant R2_Conservation is violated. (trace states: 5)
+ReleaseFromSold: Error: Action property R4_Transitions is violated. (trace states: 5)
+DoubleRelease: Error: Invariant R2_Conservation is violated. (trace states: 5)
+NoRetryFairness: Error: Temporal property R8_Progress was violated. (trace states: 8)
